@@ -1,3 +1,5 @@
+## [Live link!]() (not functional yet, sorry!)
+
 # Welcome to the Pindrip wiki!
 
 Please browse the following links:
