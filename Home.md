@@ -1,6 +1,6 @@
-## [Live link!]() (not functional yet, sorry!)
-
 # Welcome to the Pindrip wiki!
+
+## [Live link!]() (not functional yet, sorry!)
 
 Please browse the following links:
 - [Features List](https://github.com/g-hor/pindrip/wiki/Features-List)
