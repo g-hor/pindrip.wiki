@@ -35,7 +35,7 @@ Pindrip is a clone of Pinterest, [a visual discovery engine for finding ideas li
 
 ### 7. Production README (0.5 days)
 
-### Bonus
+#### Bonus
 ### 1. Feed 
 - Users will be shown feeds of recommended pins based on their interests and previous Pins.
 - Users can also search for Pins by keywords.
