@@ -33,7 +33,7 @@ Pindrip is a clone of [Pinterest](https://www.pinterest.com/), [a visual discove
 
 ## 7. Production README (0.5 days)
 
-#### Bonus
+### Bonus
 ## 1. Feed 
 - Users will be shown feeds of recommended pins based on their interests and previous Pins.
 - Users can also search for Pins by keywords.
