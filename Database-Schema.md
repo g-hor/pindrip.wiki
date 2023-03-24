@@ -38,14 +38,15 @@ index on `user_id, unique: true`
 
 ## `pins`
 
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | bigint        | not null, primary key |
-| `title`         | string        |                       |
-| `description`   | text          |                       |
-| `website`       | string        |                       |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | bigint        | not null, primary key          |
+| `title`         | string        |                                |
+| `description`   | text          |                                |
+| `website`       | string        |                                |
+| `user_id`       | bigint        | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 
 `belongs_to user`
 
