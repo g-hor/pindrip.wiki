@@ -62,12 +62,14 @@
 * `has_many pins`
 
 ## `follows`
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | bigint        | not null, primary key |
-| `follower_id`   | bigint        | not null              |
-| `following_id`  | bigint        | not null              |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | bigint        | not null, primary key          |
+| `follower_id`   | bigint        | not null, indexed, foreign key |
+| `following_id`  | bigint        | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 
-* 
+* index on `follower_id`
+* index on `following_id`
+* index on `[:follower_id, :following_id], unique: true`
