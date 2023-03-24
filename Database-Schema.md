@@ -7,7 +7,7 @@
 | `session_token`   | string        | not null, indexed, unique |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
-|---------------------------------------------------------------|
+
 index on `email, unique: true`
 index on `session_token, unique: true`
 `has_one profile`
@@ -29,7 +29,7 @@ index on `session_token, unique: true`
 | `user_id`       | bigint        | not null, indexed, foreign key, unique |
 | `created_at`    | datetime      | not null                               |
 | `updated_at`    | datetime      | not null                               |
-|--------------------------------------------------------------------------|
+
 index on `username, unique: true`
 index on `user_id, unique: true`
 `user_id` references `users`
