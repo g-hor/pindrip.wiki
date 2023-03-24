@@ -13,8 +13,8 @@ index on `session_token, unique: true`
 `has_one profile`  
 `has_many pins`  
 `has_many boards`  
-`has_many followers through follows`  
-`has_many followed_users through follows`  
+`has_many followers`   
+`has_many followings`  
 
 ## `profiles`
 | **column name** | **data type** | **details**                            |
@@ -38,8 +38,16 @@ index on `user_id, unique: true`
 
 ## `pins`
 
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | bigint        | not null, primary key |
+| `title`         | string        |                       |
+| `description`   | text          |                       |
+| `website`       | string        |                       |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
 `belongs_to user`
-`belongs_to board`
 
 ## `boards`
 
