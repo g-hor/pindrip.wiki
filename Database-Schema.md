@@ -8,13 +8,13 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-index on `email, unique: true`
-index on `session_token, unique: true`
-`has_one profile`
-`has_many pins`
-`has_many boards`
-`has_many followers through follows`
-`has_many followed_users through follows`
+index on `email, unique: true`  
+index on `session_token, unique: true`  
+`has_one profile`  
+`has_many pins`  
+`has_many boards`  
+`has_many followers through follows`  
+`has_many followed_users through follows`  
 
 ## `profiles`
 | **column name** | **data type** | **details**                            |
