@@ -22,10 +22,11 @@ index on `session_token, unique: true`
 | `id`            | bigint        | not null, primary key                  |
 | `first_name`    | string        |                                        |
 | `last_name`     | string        |                                        |
+| `username`      | string        | indexed, unique                        |
 | `about`         | text          |                                        |
 | `pronouns`      | string        |                                        |
 | `website`       | string        |                                        |
-| `username`      | string        | indexed, unique                        |
+| `avatar`        | string        |                                        |
 | `user_id`       | bigint        | not null, indexed, foreign key, unique |
 | `created_at`    | datetime      | not null                               |
 | `updated_at`    | datetime      | not null                               |
