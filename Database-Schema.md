@@ -30,10 +30,10 @@ index on `session_token, unique: true`
 | `created_at`    | datetime      | not null                               |
 | `updated_at`    | datetime      | not null                               |
 
-index on `username, unique: true`
-index on `user_id, unique: true`
-`user_id` references `users`
-`belongs_to user`
+index on `username, unique: true`  
+index on `user_id, unique: true`  
+`user_id` references `users`  
+`belongs_to user`  
 
 ## `pins`
 
