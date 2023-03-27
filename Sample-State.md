@@ -1,1 +1,11 @@
-Here is a sample.
+```js
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+      }
+    }
+  }
+}
+```
