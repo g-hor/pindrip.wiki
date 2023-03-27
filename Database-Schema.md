@@ -49,6 +49,7 @@
 
 * index on `user_id`
 * `belongs_to user`
+* `has_many boards through board_pins`
 
 ## `boards`
 | **column name** | **data type** | **details**                    |
@@ -61,7 +62,7 @@
 
 * index on `user_id`
 * `belongs_to user`
-* `has_many pins`
+* `has_many pins through board_pins`
 
 ## `follows`
 | **column name** | **data type** | **details**                    |
@@ -76,3 +77,18 @@
 * index on `following_id`
 * index on `[:follower_id, :following_id], unique: true`
 * `belongs_to user`
+
+## `board_pins`
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | bigint        | not null, primary key          |
+| `board_id`      | bigint        | not null, indexed, foreign key |
+| `pin_id`        | bigint        | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+* index on `board_id`
+* index on `pin_id`
+* index on `[:board_id, :pin_id], unique: true`
+* `belongs_to pin`
+* `belongs_to board`
