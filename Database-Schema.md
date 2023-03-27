@@ -42,11 +42,12 @@
 | `id`            | bigint        | not null, primary key          |
 | `title`         | string        |                                |
 | `description`   | text          |                                |
-| `website`       | string        |                                |
+| `website_url`   | string        |                                |
 | `user_id`       | bigint        | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
+* index on `user_id`
 * `belongs_to user`
 
 ## `boards`
@@ -58,6 +59,7 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
+* index on `user_id`
 * `belongs_to user`
 * `has_many pins`
 
@@ -73,3 +75,4 @@
 * index on `follower_id`
 * index on `following_id`
 * index on `[:follower_id, :following_id], unique: true`
+* `belongs_to user`
