@@ -75,7 +75,19 @@
     },
     boards: {
       1: {
-
+        id: 1,
+        name: "All Pins",
+        userId: 1
+      },
+      2: {
+        id: 2,
+        name: "Cool Fits",
+        userId: 1
+      },
+      3: {
+        id: 3,
+        name: "All Pins",
+        userId: 2
       }
     }
   }
