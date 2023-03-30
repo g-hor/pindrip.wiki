@@ -12,7 +12,6 @@ Pindrip is a clone of [Pinterest](https://www.pinterest.com/), [a visual discove
 
 ## 3. Profile (2 days) - (Create, Read, Update, Delete)
 - Profiles are automatically created for users who create an account.
-- Upon account creation, users are asked to select the styles of outfits they would like to see in their feed.
 - Users can view and update their Profile settings. 
 - Users can delete their account and Profile.
 
@@ -35,6 +34,7 @@ Pindrip is a clone of [Pinterest](https://www.pinterest.com/), [a visual discove
 
 ## Bonus
 ### 1. Feed 
+- Upon account creation, users are asked to select the styles of outfits they would like to see in their feed.
 - Users will be shown feeds of recommended pins based on their interests and previous Pins.
 - Users can also search for Pins by keywords.
 
