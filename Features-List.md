@@ -31,8 +31,8 @@ Pindrip is a clone of [Pinterest](https://www.pinterest.com/), [a visual discove
 
 ## 7. Production README (0.5 days)
 
-#### Bonus
-### 1. Feed 
+## *Bonus*
+## 1. Feed 
 - Upon account creation, users are asked to select the styles of outfits they would like to see in their feed.
 - Users will be shown feeds of recommended pins based on their interests and previous Pins.
 - Users can also search for Pins by keywords.
