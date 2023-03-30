@@ -10,10 +10,9 @@ Pindrip is a clone of [Pinterest](https://www.pinterest.com/), [a visual discove
 - Without being logged in, users can also browse Pins, but may not save Pins, create Boards, or follow users. 
 - Users can log out.
 
-## 3. Profile (2 days) - (Create, Read, Update, Delete)
+## 3. Profile (2 days) - (Create, Read, Update)
 - Profiles are automatically created for users who create an account.
 - Users can view and update their Profile settings. 
-- Users can delete their account and Profile.
 
 ## 4. Pins (3 days) - (Create, Read, Update, Delete)
 - Users can create Pins by uploading pictures/videos.
