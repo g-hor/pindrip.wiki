@@ -31,14 +31,14 @@ Pindrip is a clone of [Pinterest](https://www.pinterest.com/), [a visual discove
 
 ## 7. Production README (0.5 days)
 
-## Bonus
+#### Bonus
 ### 1. Feed 
 - Upon account creation, users are asked to select the styles of outfits they would like to see in their feed.
 - Users will be shown feeds of recommended pins based on their interests and previous Pins.
 - Users can also search for Pins by keywords.
 
-### 2. Drips (Likes) - (Create, Read, Delete)
+## 2. Drips (Likes) - (Create, Read, Delete)
 - Users can 'Drip' other users' Pins to express favor for those Pins and influence their feed to show more related content.
 
-### 3. Notifications 
+## 3. Notifications 
 - Users will receive notifications when other users save or Drip their Pins.
