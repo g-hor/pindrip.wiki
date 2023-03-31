@@ -116,6 +116,10 @@
         boardId: 3,
         pinId: 3
       }
+    },
+    errors: {
+      1: {
+      },
     }
   }
 }
