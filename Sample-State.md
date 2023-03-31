@@ -4,7 +4,7 @@
     users: {
       1: {
         id: 1,
-        email: "firstuser@example.com"
+        email: "firstuser@example.com",
         firstName: "demolition",
         lastName: "user",
         username: "DemoUser",
