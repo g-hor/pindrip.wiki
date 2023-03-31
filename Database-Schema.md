@@ -6,6 +6,11 @@
 | `username`        | string        | indexed, unique           |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
+| `first_name`    | string        |                                        |
+| `last_name`     | string        |                                        |
+| `about`         | text          |                                        |
+| `pronouns`      | string        |                                        |
+| `website`       | string        |                                        |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
@@ -17,24 +22,6 @@
 * `has_many boards`  
 * `has_many followers`   
 * `has_many followings`  
-
-## `profiles`
-| **column name** | **data type** | **details**                            |
-|-----------------|---------------|----------------------------------------|
-| `id`            | bigint        | not null, primary key                  |
-| `first_name`    | string        |                                        |
-| `last_name`     | string        |                                        |
-| `about`         | text          |                                        |
-| `pronouns`      | string        |                                        |
-| `website`       | string        |                                        |
-| `avatar`        | string        |                                        |
-| `user_id`       | bigint        | not null, indexed, foreign key, unique |
-| `created_at`    | datetime      | not null                               |
-| `updated_at`    | datetime      | not null                               |
-
-* index on `user_id, unique: true`  
-* `user_id` references `users`  
-* `belongs_to user`  
 
 ## `pins`
 | **column name** | **data type** | **details**                    |
