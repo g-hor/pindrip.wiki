@@ -17,7 +17,6 @@
 * index on `email, unique: true`  
 * index on `username, unique: true`  
 * index on `session_token, unique: true`  
-* `has_one profile`  
 * `has_many pins`  
 * `has_many boards`  
 * `has_many followers`   
