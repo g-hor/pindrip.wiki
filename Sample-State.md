@@ -5,49 +5,32 @@
       1: {
         id: 1,
         email: "firstuser@example.com"
-      }, 
-      2: {
-        id: 2,
-        email: "babyshark@ocean.com"
-      }, 
-      3: {
-        id: 3,
-        email: "fashionista4eva@email.com"
-      }
-    },
-    profiles: {
-      1: {
-        id: 1,
         firstName: "demolition",
         lastName: "user",
         username: "DemoUser",
         about: "This is the demo user account!",
         pronouns: "they/them",
-        website: "https://pinterest.com",
-        avatar: "tinyurl.com/muwn9jcs",
-        userId: 1
+        website: "https://pinterest.com"
       }, 
       2: {
         id: 2,
+        email: "babyshark@ocean.com",
         firstName: "Shan",
         lastName: "K",
         username: "shank35",
         about: "Super cool dude",
         pronouns: "he/him",
-        website: null,
-        avatar: null,
-        userId: 2
+        website: null
       }, 
       3: {
         id: 3,
+        email: "fashionista4eva@email.com",
         firstName: null,
         lastName: null,
         username: null,
         about: null,
         pronouns: null,
-        website: null,
-        avatar: null,
-        userId: 3
+        website: null
       }
     },
     pins: {
@@ -88,6 +71,50 @@
         id: 3,
         name: "All Pins",
         userId: 2
+      }
+    },
+    follows: {
+      1: {
+        id: 1,
+        followerId: 1,
+        followingId: 2
+      }, 
+      2: {
+        id: 2,
+        followerId: 2,
+        followingId: 1
+      }, 
+      3: {
+        id: 3,
+        followerId: 3,
+        followingId: 1
+      },
+      4: {
+        id: 4,
+        followerId: 3,
+        followingId: 2
+      }
+    },
+    boardPins: {
+      1: {
+        id: 1,
+        boardId: 1,
+        pinId: 1
+      }, 
+      2: {
+        id: 2,
+        boardId: 1,
+        pinId: 2
+      },
+      3: {
+        id: 3,
+        boardId: 2,
+        pinId: 2
+      },
+      4: {
+        id: 4,
+        boardId: 3,
+        pinId: 3
       }
     }
   }
