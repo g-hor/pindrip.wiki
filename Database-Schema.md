@@ -43,7 +43,7 @@
 |-----------------|---------------|--------------------------------|
 | `id`            | bigint        | not null, primary key          |
 | `name`          | string        |                                |
-| `description`   | string        |                                | 
+| `description`   | text          |                                | 
 | `user_id`       | bigint        | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
