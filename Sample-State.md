@@ -128,7 +128,8 @@
         "Your password is too short! You need 6+ characters."
       ],
       usernameErrors: [
-        "That username is already taken."
+        "That username is already taken.",
+        "A username must contain only numbers and letters."
       ]
     },
     modal: {
