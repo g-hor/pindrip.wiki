@@ -118,8 +118,19 @@
       }
     },
     errors: {
-      1: {
-      },
+      emailErrors: [
+        'Deja vu! That email's taken.',
+        'Hmm... that doesn't look like an email address.'
+      ],
+      passwordErrors: [
+        'The password you entered is incorrect. Try again or reset your password.', 
+        'Please make a stronger password.',
+        'Your password is too short! You need 6+ characters.'
+      ],
+      usernameErrors: ['Username already taken']
+    },
+    modal: {
+      modalState: [true, false]
     }
   }
 }
