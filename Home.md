@@ -1,6 +1,6 @@
 # Welcome to the Pindrip wiki!
 
-## [Live link!]() (not functional yet, sorry!)
+## [Check out the live link!](https://pindrip.onrender.com/)
 
 Please browse the following links:
 - [Features List](https://github.com/g-hor/pindrip/wiki/Features-List)
