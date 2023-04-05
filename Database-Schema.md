@@ -76,6 +76,6 @@
 
 * index on `board_id`
 * index on `pin_id`
-* index on `[:board_id, :pin_id], unique: true`
+* index on `[:board_id, :pin_id]`
 * `belongs_to pin`
 * `belongs_to board`
