@@ -2,17 +2,17 @@
 {
   entities: {
     users: {
-      1: {
+      demo: {
         id: 1,
         email: "firstuser@example.com",
         firstName: "demolition",
         lastName: "user",
-        username: "DemoUser",
+        username: "demo",
         about: "This is the demo user account!",
         pronouns: "they/them",
         website: "https://pinterest.com"
       }, 
-      2: {
+      shank35: {
         id: 2,
         email: "babyshark@ocean.com",
         firstName: "Shan",
@@ -22,12 +22,12 @@
         pronouns: "he/him",
         website: null
       }, 
-      3: {
+      fashionista4eva: {
         id: 3,
         email: "fashionista4eva@email.com",
-        firstName: null,
+        firstName: "fashionista4eva",
         lastName: null,
-        username: null,
+        username: "fashionista4eva",
         about: null,
         pronouns: null,
         website: null
