@@ -10,7 +10,9 @@
         username: "demo",
         about: "This is the demo user account!",
         pronouns: "they/them",
-        website: "https://pinterest.com"
+        website: "https://pinterest.com",
+        gender: "capybara",
+        country: "Antarctica"
       }, 
       shank35: {
         id: 2,
@@ -20,7 +22,9 @@
         username: "shank35",
         about: "Super cool dude",
         pronouns: "he/him",
-        website: null
+        website: null,
+        gender: "Male",
+        country: "Belgium"
       }, 
       fashionista4eva: {
         id: 3,
@@ -30,7 +34,9 @@
         username: "fashionista4eva",
         about: null,
         pronouns: null,
-        website: null
+        website: null,
+        gender: "Female",
+        country: null
       }
     },
     pins: {
