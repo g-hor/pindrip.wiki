@@ -7,7 +7,7 @@ Pindrip is a clone of [Pinterest](https://www.pinterest.com/), [a visual discove
 - Users can create an account, and they can log in using their valid credentials.
 - With invalid credentials, errors will be rendered. 
 - Upon successful login, users will be taken to their feed, which displays Pins from users they follow and Pins from topics in which they expressed interest.
-- Without being logged in, users can also browse Pins, but may not save Pins, create Boards, or follow users. 
+- Without being logged in, users will only have access to the splash page.
 - Users can log out.
 
 ## 3. Profile (2 days) - (Create, Read, Update)
