@@ -15,7 +15,7 @@ Pindrip is a clone of [Pinterest](https://www.pinterest.com/), [a visual discove
 - Users can view and update their Profile settings. 
 
 ## 4. Pins (3 days) - (Create, Read, Update, Delete)
-- Users can create Pins by uploading pictures/videos.
+- Users can create Pins by uploading pictures.
 - Pins can have an optional title, description, and link.
 - Users can edit their own Pins or delete them at any time.
 - Users can also save Pins created by other users.
