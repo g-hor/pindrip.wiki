@@ -30,7 +30,7 @@
 | `id`            | bigint        | not null, primary key          |
 | `title`         | string        |                                |
 | `description`   | text          |                                |
-| `website_url`   | string        |                                |
+| `website`   | string        |                                |
 | `user_id`       | bigint        | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
