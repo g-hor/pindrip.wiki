@@ -44,7 +44,7 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | bigint        | not null, primary key          |
-| `name`          | string        |                                |
+| `name`          | string        | not null                       |
 | `description`   | text          |                                | 
 | `user_id`       | bigint        | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
